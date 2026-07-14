@@ -17,6 +17,7 @@ if(isset($_POST['login'])){
         if(password_verify($password,$row['password'])){
 
             $_SESSION['username']=$username;
+            $_SESSION["role"] = $row["role"];
             header("Location: add_post.php");
 
         }else{
